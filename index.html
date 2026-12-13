@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Безопасный мир — памятки и тест для школьников</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Безопасный мир</h1>
+    <p>Простые памятки и итоговый тест для школьников: улица, интернет и действия при террористической угрозе.</p>
+    <nav>
+      <a href="#guides">Памятки</a>
+      <a href="#quiz">Итоговый тест</a>
+      <a href="#emergency">Экстренный номер: 112</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="guides">
+      <h2>Три сферы безопасности</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="badge">Сфера 1</span>
+          <h3>На улице</h3>
+          <ul>
+            <li>Переходи дорогу только по пешеходному переходу, сняв наушники и убрав телефон.</li>
+            <li>С велосипеда или самоката на зебре нужно слезть и вести его рядом.</li>
+            <li>Не садись в машины к незнакомцам и не уходи с ними под любым предлогом.</li>
+            <li>В тёмное время выбирай освещённые улицы и носи светоотражатели.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <span class="badge">Сфера 2</span>
+          <h3>В интернете</h3>
+          <ul>
+            <li>Ставь сложные уникальные пароли и включай двухфакторную защиту.</li>
+            <li>Не публикуй домашний адрес, номер школы, расписание и фото документов.</li>
+            <li>Не переходи по подозрительным ссылкам и не вводи коды из СМС на чужих сайтах.</li>
+            <li>Если в сети угрожают или шантажируют — сохрани скриншоты и скажи взрослым.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <span class="badge">Сфера 3</span>
+          <h3>При угрозе теракта</h3>
+          <ul>
+            <li>Не трогай, не открывай и не пинай бесхозные сумки, коробки и пакеты.</li>
+            <li>Отойди от подозрительного предмета подальше и сообщи взрослым или по номеру 112.</li>
+            <li>При стрельбе или взрывах уходи в сторону от опасности, держись ниже и ищи капитальное укрытие.</li>
+            <li>Отключи звук и вибрацию на телефоне и выполняй команды спасателей и полиции.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <h2>Итоговая форма проверки знаний</h2>
+      <form class="card" id="safetyForm">
+        <div class="question">
+          <p>1. Как правильно пересечь пешеходный переход на велосипеде?</p>
+          <label class="option"><input type="radio" name="q1" value="0">Быстро проехать, пока мало машин</label>
+          <label class="option"><input type="radio" name="q1" value="1">Слезть с велосипеда, убрать наушники и перейти пешком</label>
+          <label class="option"><input type="radio" name="q1" value="0">Ехать медленно, глядя в навигатор</label>
+        </div>
+
+        <div class="question">
+          <p>2. Незнакомец в чате прислал ссылку на «бесплатные бонусы» и просит код из СМС. Что делать?</p>
+          <label class="option"><input type="radio" name="q2" value="0">Ввести код, чтобы проверить, сработает ли</label>
+          <label class="option"><input type="radio" name="q2" value="0">Переслать ссылку друзьям в классный чат</label>
+          <label class="option"><input type="radio" name="q2" value="1">Закрыть ссылку, никому не сообщать код и заблокировать отправителя</label>
+        </div>
+
+        <div class="question">
+          <p>3. Ты заметил на остановке бесхозный рюкзак без хозяина. Твои действия?</p>
+          <label class="option"><input type="radio" name="q3" value="1">Не трогать, отойти на безопасное расстояние и позвонить 112</label>
+          <label class="option"><input type="radio" name="q3" value="0">Заглянуть внутрь, чтобы найти контакты владельца</label>
+          <label class="option"><input type="radio" name="q3" value="0">Отодвинуть ногой под скамейку</label>
+        </div>
+
+        <div class="question">
+          <p>4. Что стоит сделать с телефоном, если пришлось спрятаться во время нападения?</p>
+          <label class="option"><input type="radio" name="q4" value="0">Включить фонарик, чтобы лучше видеть</label>
+          <label class="option"><input type="radio" name="q4" value="1">Выключить звук и вибрацию</label>
+          <label class="option"><input type="radio" name="q4" value="0">Начать прямой эфир в соцсетях</label>
+        </div>
+
+        <button type="submit">Проверить результат</button>
+        <div class="result" id="resultBox"></div>
+      </form>
+    </section>
+
+    <section id="emergency">
+      <div class="card">
+        <h3>Единый номер экстренных служб — 112</h3>
+        <p style="margin: 0; color: var(--muted);">Работает бесплатно с мобильного телефона даже без сим-карты. Спокойно назови адрес или ориентир и коротко опиши, что произошло.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Проект «Безопасный мир» · Николашин Егор, 10И класс
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
